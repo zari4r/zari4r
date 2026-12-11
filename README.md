@@ -82,9 +82,9 @@ A desktop application developed with Python and Tkinter to manage personal incom
 
 <p align="center">
   <a href="https://t.me/zari4r">
-    <img src="https://img.shields.io/badge/Telegram-Contact%20Me-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
+    <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white&label=" alt="Telegram" />
   </a>
   <a href="mailto:zarir707@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-Email%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white&label=" alt="Gmail" />
   </a>
 </p>
