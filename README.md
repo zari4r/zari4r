@@ -54,14 +54,17 @@ I enjoy learning new technologies, building practical projects, and applying eng
 
 ## ⚙️ Engineering & Design
 
-## ⚙️ Engineering & Design
-
 <p align="left">
   <img src="https://commons.wikimedia.org/wiki/Special:FilePath/SOLIDWORKS_Logo.svg" height="22" alt="SOLIDWORKS" />
   &nbsp;&nbsp;&nbsp;
   <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Autodesk_AutoCAD_Logo.svg" height="22" alt="AutoCAD" />
 </p>
 
+- 3D Modeling & Assembly
+- Mechanical Design
+- Technical Drawings
+- Industrial Equipment Design
+  
 ## 🚀 Featured Projects
 
 ### 💰 Personal Expense Tracker
