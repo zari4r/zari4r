@@ -40,6 +40,12 @@ I enjoy learning new technologies, building practical projects, and applying eng
 
 ## 🧠 Areas of Interest
 
+<h3>🤖 AI & Machine Learning</h3>
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn&perline=4" height="42" />
+</p>
+
 - Artificial Intelligence & Machine Learning
 - Deep Learning & Computer Vision
 - Software Development
