@@ -52,15 +52,17 @@ I enjoy learning new technologies, building practical projects, and applying eng
 
 ---
 
-## ⚙️ Industrial & Mechanical Design
+## ⚙️ Engineering & Design
+
+<p align="left">
+  <img src="https://img.shields.io/badge/SolidWorks-Professional-FF0000?style=for-the-badge&logo=dassaultsystemes&logoColor=white" alt="SolidWorks" />
+  <img src="https://img.shields.io/badge/AutoCAD-CAD%20Design-E51937?style=for-the-badge&logo=autodesk&logoColor=white" alt="AutoCAD" />
+</p>
 
 - 3D Modeling & Assembly
 - Mechanical Design
 - Technical Drawings
 - Industrial Equipment Design
-- SolidWorks
-
----
 
 ## 🚀 Featured Projects
 
