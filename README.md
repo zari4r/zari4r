@@ -24,7 +24,7 @@ I enjoy learning new technologies, building practical projects, and applying eng
 
 ### Programming & Development
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=python,html,css,js,git,github](https://skillicons.dev/icons?i=python,html,css,js,git,github)" alt="Programming skills" /> \</p>
+<p>   <img src="[https://skillicons.dev/icons?i=python,html,css,js,git,github](https://skillicons.dev/icons?i=python,html,css,js,git,github)" alt="Programming skills" /> \</p>
 
 ### Database & Other Tools
 
