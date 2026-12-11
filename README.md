@@ -79,9 +79,7 @@ A desktop application developed with Python and Tkinter to manage personal incom
 
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=zari4r&show_icons=true&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api?username=zari4r\&show_icons=true\&theme=github_dark\&hide_border=true)" alt="GitHub Statistics" /> \</p>
-
----
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=zari4r&show_icons=true&theme=github_dark&hide_border=true)
 
 ## 🤝 Connect With Me
 
