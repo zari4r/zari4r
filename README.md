@@ -2,7 +2,7 @@
   <img src="./github-banner.png" width="100%" alt="Zahra Rajabzadeh" />
 </p>
 
-##Hi, I'm Zahra Rajabzadeh 👋
+## Hi, I'm Zahra Rajabzadeh 👋
 
 <h3 align="center">
 &#x20; Computer Engineering Graduate | M.Sc. Student in Artificial Intelligence
