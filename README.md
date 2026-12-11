@@ -1,12 +1,12 @@
 # Hi, I'm Zahra Rajabzadeh 👋
 
-\<h3 align="center">
+<h3 align="center">
 &#x20; Computer Engineering Graduate | M.Sc. Student in Artificial Intelligence
-\</h3>
+</h3>
 
-\<p align="center">
+<p align="center">
 &#x20; Exploring Artificial Intelligence, Software Development, and Engineering Design.
-\</p>
+</p>
 
 ---
 
