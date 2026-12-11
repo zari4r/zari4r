@@ -53,12 +53,13 @@ I enjoy learning new technologies, building practical projects, and applying eng
 
 ---
 
-## ⚙️ Engineering & Design
+
+<h3>⚙️ Engineering & Design</h3>
 
 <p align="left">
-  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/SOLIDWORKS_Logo.svg" height="22" alt="SOLIDWORKS" />
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Autodesk_AutoCAD_Logo.svg" height="22" alt="AutoCAD" />
+  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/SOLIDWORKS_Logo.svg" height="26" />
+  &nbsp;&nbsp;
+  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Autodesk_AutoCAD_Logo.svg" height="26" />
 </p>
 
 - 3D Modeling & Assembly
