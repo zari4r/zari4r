@@ -34,6 +34,11 @@ I enjoy learning new technologies, building practical projects, and applying eng
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </p>
 
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,html,css,js,mysql,git,github,vscode&perline=8" height="42" />
+</p>
+
+
 ### Database & Other Tools
 
 - SQL & Database Systems
