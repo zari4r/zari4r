@@ -55,10 +55,12 @@ I enjoy learning new technologies, building practical projects, and applying eng
 ## ⚙️ Engineering & Design
 
 <p align="left">
-  <img src="https://img.shields.io/badge/SolidWorks-Professional-FF0000?style=for-the-badge&logo=dassaultsystemes&logoColor=white" alt="SolidWorks" />
-  <img src="https://img.shields.io/badge/AutoCAD-CAD%20Design-E51937?style=for-the-badge&logo=autodesk&logoColor=white" alt="AutoCAD" />
+  <img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/SOLIDWORKS_Logo.svg" height="65" alt="SOLIDWORKS" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Autodesk_AutoCAD_Logo.svg" height="65" alt="AutoCAD" />
 </p>
 
+**Engineering Skills**
 - 3D Modeling & Assembly
 - Mechanical Design
 - Technical Drawings
