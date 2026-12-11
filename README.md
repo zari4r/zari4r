@@ -85,15 +85,11 @@ A desktop application developed with Python and Tkinter to manage personal incom
 
 ## 🤝 Connect With Me
 
-\<p align="center">
-&#x20; \<a href="[https://t.me/zari4r](https://t.me/zari4r)">
-&#x20;   \<img src="[https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge\&logo=telegram\&logoColor=white)" alt="Telegram" />
-&#x20; \</a>
-&#x20; \<a href="mailto\:zarir707\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email" />
-&#x20; \</a>
-\</p>
-
----
-
-\<p align="center">   \<i>Learning continuously, building practically, and exploring across engineering disciplines.\</i> \</p>
+<p align="center">
+  <a href="https://t.me/zari4r">
+    <img src="https://img.shields.io/badge/Telegram-Contact%20Me-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
+  </a>
+  <a href="mailto:zarir707@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-Email%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
